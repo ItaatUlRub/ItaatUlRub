@@ -1,128 +1,209 @@
-
 # Itaatul Rub
 
-**Data Science & Artificial Intelligence Graduate | Aspiring PhD Researcher | Machine Learning & Data Analytics**
+**MS in Data Science & Artificial Intelligence | Aspiring PhD Researcher | Machine Learning | Deep Learning | Demand Forecasting | Supply Chain Analytics**
 
 Based in Riyadh, Saudi Arabia.
 
-I am a Data Science and Artificial Intelligence graduate with academic and project-based research experience in machine learning, deep learning, time-series forecasting and supply chain analytics.
+## About Me
 
-I am seeking funded PhD opportunities for Fall 2027, as well as professional opportunities in Data Science, Artificial Intelligence, Machine Learning and Data Analytics.
+I am a Master's graduate in Data Science and Artificial Intelligence with academic and project-based research experience in machine learning, deep learning, predictive analytics, demand forecasting and supply chain analytics.
 
----
+My long-term objective is to pursue fully funded doctoral research opportunities for Fall 2027.
+
+I am currently seeking internship opportunities in Riyadh, Saudi Arabia, to gain practical industry experience, contribute to real-world projects and strengthen my technical and research capabilities.
 
 ## Education
 
 ### Master of Science (MS) in Data Science and Artificial Intelligence
+
 - European Global Institute of Innovation & Technology, Malta
 - Department of Technology
 - 90 ECTS | MQF/EQF Level 7
+- Overall Grade: 64% (Good Pass)
+- Capstone Grade: 72% (Merit)
 - Completed: August 2026
 - Studied through BIG Academy, Riyadh, Saudi Arabia
 
-
 ### Postgraduate Diploma in Data Analytics
+
 - Eucléa Business School, France
 - 90 ECTS
 - Academic Year: 2024–2025
 - Diploma awarded: March 2026
 - Studied through BIG Academy, Riyadh, Saudi Arabia
 
-
 ### Associate Diploma in Artificial Intelligence and Machine Learning Technology
+
 - BIG Academy, Saudi Arabia
 - Department of Computer and Information Technology
-- Approved by the Technical and Vocational Training Corporation (TVTC), Saudi Arabia
+- TVTC-approved qualification
 - GPA: 3.74/5.00 (Good)
 - Completed: September 2026
 
 ### Bachelor of Computer Applications (BCA)
-- Amity University, Uttar Pradesh, India
-- Graduated: 2025
-- Classification: First Division
 
----
+- Amity University, Uttar Pradesh, India
+- CGPA: 6.55/10
+- First Division
+- Completed: 2025
 
 ## Research Interests
 
-- Artificial Intelligence and Machine Learning
-- Deep Learning and Neural Networks
-- Time-Series Analysis and Demand Forecasting
-- Predictive Analytics
-- Probabilistic Forecasting and Uncertainty Quantification
-- Supply Chain Analytics
-- Inventory Optimization and Decision Support
-- Explainable and Reproducible Machine Learning
-
----
+- Artificial Intelligence
+- Machine Learning and Deep Learning
+- Data Science and Predictive Analytics
+- Time Series and Demand Forecasting
+- Supply Chain Analytics and Resilience
+- Uncertainty Quantification
+- Inventory Planning and Replenishment
+- Operations Research and Decision Support
+- Research Reproducibility
 
 ## Technical Skills
 
-| Category | Skills |
-|---|---|
-| Programming | Python, SQL |
-| Data Analysis | Pandas, NumPy, Exploratory Data Analysis |
-| Machine Learning | Random Forest, XGBoost, Scikit-learn |
-| Deep Learning | TensorFlow, Keras, LSTM |
-| Data Visualization | Matplotlib, Seaborn, Tableau |
-| Forecasting | Time-Series Analysis, Lag Features, Rolling Statistics |
-| Model Evaluation | MAE, RMSE, MAPE |
-| Research | Literature Review, Experimental Design, Reproducibility |
+### Programming and Data Analysis
 
----
+- Python
+- SQL
+- Pandas
+- NumPy
+- Microsoft Excel
+- Data Cleaning
+- Exploratory Data Analysis
+- Statistical Data Analysis
 
-## Academic Research Project
+### Business Intelligence and Visualization
 
-### Machine Learning for Demand Forecasting and Supply Chain Analytics
+- Microsoft Power BI (Self-study)
+- Tableau
+- Matplotlib
+- Seaborn
+- Business Intelligence
+- Data Visualization
 
-My Master's capstone research investigated the application of Random Forest, XGBoost and Long Short-Term Memory (LSTM) models to retail demand forecasting using the M5 Forecasting Dataset.
+### Machine Learning and Deep Learning
 
-The project involved:
+- Scikit-learn
+- Random Forest
+- XGBoost
+- TensorFlow
+- Keras
+- Long Short-Term Memory (LSTM)
+- Feature Engineering
+- Model Evaluation
+- Predictive Analytics
 
-- Data preprocessing and exploratory analysis
-- Feature engineering
-- Comparative machine learning experiments
-- Chronological training and testing
-- Forecasting performance evaluation
-- Feature importance analysis
-- Research reproducibility and technical verification
+### Development and Research Tools
 
-I am currently developing the research portfolio further, with an emphasis on reliable forecasting, methodological improvements and reproducible experiments.
+- Git
+- GitHub
+- Jupyter Notebook
+- Python Virtual Environments
+- Research Documentation
+- Experimental Reproducibility
 
-The complete research repository is being prepared for release, subject to applicable publication permissions.
+## MSc Capstone Research
 
----
+### A Comparative Study of Machine Learning Algorithms for Demand Forecasting and Supply Chain Optimization in Logistics Operations
 
-## Future Research Directions
+Dataset: M5 Forecasting Dataset
 
-- Uncertainty-aware demand forecasting
-- Probabilistic machine learning
-- Reliable and explainable forecasting models
-- Inventory replenishment under variable supplier lead times
-- Data-driven operational decision support
-- Reproducible AI and machine learning research
+The research compared Random Forest, XGBoost and LSTM models for retail demand forecasting.
 
----
+Key experimental achievements:
 
-## Academic and Professional Opportunities
+- 500 product-store series
+- 928,500 processed observations
+- 33 engineered forecasting features
+- 742,800 training observations
+- 185,700 test observations per model
+- Three machine learning and deep learning models
 
-I am interested in:
+## Post-Degree Research Revalidation
 
-- Fully funded PhD opportunities for Fall 2027
-- Research Assistant positions
-- Data Scientist roles
-- Data Analyst roles
-- Machine Learning and AI opportunities
-- Academic and industrial research collaborations
+December 2026
 
----
+The original capstone was extended through assisted experimental reproduction, technical verification and dependency security upgrades.
 
-## Connect with Me
+### Research Versions
 
+- V1.1: Capstone Research Reproduction and Technical Verification
+- V1.2: Dependency Security Upgrade and Experimental Revalidation
+
+### V1.2 Experimental Results
+
+| Model | MAE | RMSE | Modified MAPE (%) |
+|---|---:|---:|---:|
+| XGBoost | 0.8739 | 1.7998 | 52.18 |
+| Random Forest | 0.8859 | 1.8068 | 53.63 |
+| LSTM | 1.3911 | 3.0543 | 76.97 |
+
+### Technical Verification
+
+- 557,100 predictions audited
+- All nine forecasting metrics verified
+- Identical test observation identities confirmed
+- Original source code preserved byte-for-byte
+- 74 SHA256 checksums verified
+- Immutable V1.1 and V1.2 releases
+- Zero open Dependabot alerts at the December 2026 verification
+
+The original methodological limitations remain documented and are intended to be addressed in future research.
+
+Detailed research materials are maintained in a private GitHub repository pending distribution approval.
+
+## Upcoming Portfolio Project
+
+### Food Delivery Business Analytics and Operational Performance Dashboard
+
+Planned practical project covering:
+
+- SQL database queries and business analysis
+- Microsoft Excel reporting
+- Power BI interactive dashboards
+- Tableau visual analytics
+- Python exploratory data analysis
+- Customer and order analytics
+- Delivery performance analysis
+- Business KPIs and operational decision support
+
+Project status: Planned.
+
+## Career Opportunities
+
+Currently seeking internships exclusively in Riyadh, Saudi Arabia.
+
+Areas of interest:
+
+- Data Analytics
+- Data Science
+- Artificial Intelligence
+- Machine Learning
+- Deep Learning
+- Business Intelligence
+- Predictive Analytics
+- Demand Forecasting
+- Supply Chain Analytics
+- Operations and Logistics Analytics
+- Research and Development
+
+## Doctoral Research Opportunities
+
+Seeking fully funded PhD opportunities for Fall 2027 in:
+
+- Computer Science
+- Artificial Intelligence
+- Data Science
+- Machine Learning
+- Operations and Supply Chain Management
+- Applied Predictive Analytics
+
+## English Language Proficiency
+
+IELTS Academic: Overall Band 7.0
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/itaatulrub
+- GitHub: https://github.com/ItaatUlRub
 - Location: Riyadh, Saudi Arabia
-- [LinkedIn](https://www.linkedin.com/in/itaatulrub)
-- [GitHub](https://github.com/ItaatUlRub)
-
----
-
-*Committed to continuous learning, responsible artificial intelligence and reproducible scientific research.*
