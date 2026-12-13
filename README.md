@@ -8,9 +8,79 @@ Based in Riyadh, Saudi Arabia.
 
 I am a Master's graduate in Data Science and Artificial Intelligence with academic and project-based research experience in machine learning, deep learning, predictive analytics, demand forecasting and supply chain analytics.
 
-My long-term objective is to pursue fully funded doctoral research opportunities for Fall 2027.
+My long-term objective is to pursue fully funded doctoral research opportunities worldwide for Fall 2027.
 
 I am currently seeking internship opportunities in Riyadh, Saudi Arabia, to gain practical industry experience, contribute to real-world projects and strengthen my technical and research capabilities.
+
+## Featured Portfolio Projects
+
+### 01. Riyadh Food Delivery Analytics — V1.0
+
+**Status: Completed and Published | December 2026**
+
+An AI-assisted Data Science and Business Intelligence portfolio case study exploring demand, customer experience, delivery performance and operational analytics using synthetic food delivery data.
+
+[![Riyadh Food Delivery Executive Dashboard](https://raw.githubusercontent.com/ItaatUlRub/Riyadh-Food-Delivery-Analytics/main/images/executive-dashboard.png)](https://github.com/ItaatUlRub/Riyadh-Food-Delivery-Analytics)
+
+#### Project Scale
+
+| Measure | Result |
+|---|---:|
+| Synthetic orders | 500,000 |
+| Validated database records | 3,231,280 |
+| Relational database tables | 15 |
+| Delivery districts | 30 |
+| Synthetic customers | 50,000 |
+| Restaurants | 500 |
+| Delivery drivers | 1,000 |
+| Analytical SQL views | 6 |
+| Business analysis reports | 12 |
+| Analysis period | 2023–2025 |
+
+#### Executive Business KPIs
+
+| KPI | Result |
+|---|---:|
+| Delivered orders | 482,142 |
+| Completion rate | 96.43% |
+| Cancellation rate | 3.57% |
+| Delivered order value | SAR 43,552,399.81 |
+| Average order value | SAR 90.33 |
+| Average delivery time | 35.30 minutes |
+| On-time delivery | 84.67% |
+| Average customer rating | 4.39/5 |
+
+All results relate to a fictional business scenario. Delivered order value represents customer spending, not platform revenue or profit.
+
+#### Predictive Analytics
+
+- Daily demand forecasting using histogram gradient boosting.
+- Seasonal naive baseline comparison.
+- 4.21% improvement in forecast MAE on synthetic holdout data.
+- Exploratory delivery delay prediction with ROC-AUC of 0.7075.
+- Chronological model evaluation and documented limitations.
+
+#### Technologies Used
+
+Python, SQL Server, pandas, NumPy, scikit-learn, Excel, HTML, JavaScript, Git and GitHub.
+
+#### Technical Deliverables
+
+- Relational SQL Server database.
+- Synthetic data generation and validation.
+- SQL-based business analytics.
+- Python analytical processing.
+- Machine learning experiments.
+- Interactive executive dashboard.
+- Excel analytical dashboard.
+- SHA256 file integrity verification.
+- Immutable private V1.0.0 release.
+
+Native Power BI and Tableau dashboard finalization is deferred to a future version.
+
+**[View Complete Public Project Showcase](https://github.com/ItaatUlRub/Riyadh-Food-Delivery-Analytics)**
+
+The project was developed with AI assistance and family support. The complete implementation is maintained privately, while selected results, technical methodology and watermarked screenshots are available for professional and academic review.
 
 ## Education
 
@@ -65,12 +135,15 @@ I am currently seeking internship opportunities in Riyadh, Saudi Arabia, to gain
 
 - Python
 - SQL
+- Microsoft SQL Server
 - Pandas
 - NumPy
 - Microsoft Excel
 - Data Cleaning
 - Exploratory Data Analysis
 - Statistical Data Analysis
+- Relational Database Modeling
+- Business KPI Analysis
 
 ### Business Intelligence and Visualization
 
@@ -80,6 +153,7 @@ I am currently seeking internship opportunities in Riyadh, Saudi Arabia, to gain
 - Seaborn
 - Business Intelligence
 - Data Visualization
+- Executive Dashboard Reporting
 
 ### Machine Learning and Deep Learning
 
@@ -89,9 +163,11 @@ I am currently seeking internship opportunities in Riyadh, Saudi Arabia, to gain
 - TensorFlow
 - Keras
 - Long Short-Term Memory (LSTM)
+- Histogram Gradient Boosting
 - Feature Engineering
 - Model Evaluation
 - Predictive Analytics
+- Time Series Forecasting
 
 ### Development and Research Tools
 
@@ -101,6 +177,8 @@ I am currently seeking internship opportunities in Riyadh, Saudi Arabia, to gain
 - Python Virtual Environments
 - Research Documentation
 - Experimental Reproducibility
+- SHA256 Integrity Verification
+- Version Control and Release Management
 
 ## MSc Capstone Research
 
@@ -152,22 +230,20 @@ The original methodological limitations remain documented and are intended to be
 
 Detailed research materials are maintained in a private GitHub repository pending distribution approval.
 
-## Upcoming Portfolio Project
+## Portfolio Development Roadmap
 
-### Food Delivery Business Analytics and Operational Performance Dashboard
+Proposed future projects:
 
-Planned practical project covering:
-
-- SQL database queries and business analysis
-- Microsoft Excel reporting
-- Power BI interactive dashboards
-- Tableau visual analytics
-- Python exploratory data analysis
-- Customer and order analytics
-- Delivery performance analysis
-- Business KPIs and operational decision support
-
-Project status: Planned.
+| Project | Focus Area | Status |
+|---|---|---|
+| Intelligent Inventory Optimization | Inventory and Supply Chain | Proposed |
+| AI-Based Logistics Optimization | Transportation and Logistics | Proposed |
+| Construction Project Performance Analytics | Construction Industry | Proposed |
+| Procurement and Supplier Performance Analytics | Supply Chain Management | Proposed |
+| Saudi E-commerce Customer Analytics | Retail and E-commerce | Proposed |
+| Predictive Maintenance Analytics | Manufacturing | Proposed |
+| Financial Fraud Detection | Banking and Finance | Proposed |
+| Hospital Operational Analytics | Healthcare | Proposed |
 
 ## Career Opportunities
 
@@ -189,7 +265,7 @@ Areas of interest:
 
 ## Doctoral Research Opportunities
 
-Seeking fully funded PhD opportunities for Fall 2027 in:
+Seeking fully funded PhD opportunities worldwide for Fall 2027 in:
 
 - Computer Science
 - Artificial Intelligence
@@ -201,6 +277,16 @@ Seeking fully funded PhD opportunities for Fall 2027 in:
 ## English Language Proficiency
 
 IELTS Academic: Overall Band 7.0
+
+## Portfolio Protection and Usage
+
+Public project showcases are provided for professional, academic and recruitment review.
+
+Complete implementations, source code, datasets and detailed technical materials are maintained in private repositories.
+
+Public dashboard images are watermarked. No open-source license is granted unless explicitly stated. All applicable rights remain reserved by the respective rights holders, subject to applicable law and GitHub's Terms of Service.
+
+Project-specific copyright notices, development disclosures and methodological limitations are provided in the respective showcases.
 
 ## Connect With Me
 
